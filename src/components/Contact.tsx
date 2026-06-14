@@ -186,7 +186,7 @@ export default function Contact() {
                       </>
                     ) : (
                       <>
-                        <Send className="w-4 h-4" /> Transmit Documents
+                        <Send className="w-4 h-4" /> Send Message
                       </>
                     )}
                   </button>

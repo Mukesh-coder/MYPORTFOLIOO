@@ -26,7 +26,7 @@ export default function Hero({ onOpenResume }: HeroProps) {
   useEffect(() => {
     let timer: NodeJS.Timeout;
     const currentFullTitle = roles[roleIndex];
-    
+
     if (isDeleting) {
       timer = setTimeout(() => {
         setTypedTitle(prev => prev.slice(0, -1));
@@ -54,7 +54,7 @@ export default function Hero({ onOpenResume }: HeroProps) {
       if (!rightFrameRef.current) return;
       const { clientX, clientY } = e;
       const { innerWidth, innerHeight } = window;
-      
+
       const xPercent = (clientX / innerWidth - 0.5) * 30; // degrees
       const yPercent = (clientY / innerHeight - 0.5) * -30;
 
@@ -82,8 +82,8 @@ export default function Hero({ onOpenResume }: HeroProps) {
   };
 
   return (
-    <section 
-      id="home" 
+    <section
+      id="home"
       className="relative min-h-screen flex items-center justify-center pt-28 pb-20 overflow-hidden md:px-12 px-6"
     >
       {/* Background Orbs (Atmospheric Gradient from requested theme) */}
@@ -91,10 +91,10 @@ export default function Hero({ onOpenResume }: HeroProps) {
       <div className="absolute bottom-[-100px] left-[-100px] w-[500px] h-[500px] bg-[#7B61FF] rounded-full blur-[150px] opacity-10 pointer-events-none -z-10"></div>
 
       <div className="max-w-7xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
-        
+
         {/* Left Hand: Hero Information */}
         <div className="lg:col-span-7 flex flex-col items-start text-left">
-          
+
           {/* Status Badge styled with theme aesthetics */}
           <div className="inline-block px-3 py-1.5 bg-white/5 border border-white/10 rounded-full mb-6">
             <span className="text-xs tracking-widest text-[#00F5D4] font-bold uppercase font-mono">
@@ -123,21 +123,21 @@ export default function Hero({ onOpenResume }: HeroProps) {
 
           {/* Call-to-action buttons */}
           <div className="flex flex-wrap items-center gap-4 mb-10 w-full sm:w-auto">
-            <button 
+            <button
               onClick={() => handleScrollToSection('projects')}
               className="px-8 py-4 bg-white text-black font-bold rounded-sm text-sm hover:bg-[#00F5D4] hover:text-black transition-colors duration-300 pointer-events-auto flex items-center gap-2 font-display uppercase tracking-wider cursor-pointer"
             >
               View Projects <ChevronRight className="w-4 h-4" />
             </button>
-            
-            <a 
+
+            <a
               href="mailto:mukeshgondane40@gmail.com"
               className="px-8 py-4 border border-white/20 font-bold rounded-sm text-sm hover:border-white hover:bg-white/5 transition-all duration-300 flex items-center gap-2 font-display uppercase tracking-wider"
             >
               Contact Me <MessageSquare className="w-4 h-4 text-primary-accent" />
             </a>
 
-            <button 
+            <button
               onClick={onOpenResume}
               className="px-4 py-4 rounded-sm text-xs font-display font-medium tracking-wider text-neutral-400 hover:text-white transition-all duration-200 flex items-center gap-2 border border-transparent hover:border-white/5 cursor-pointer bg-transparent"
             >
@@ -150,26 +150,26 @@ export default function Hero({ onOpenResume }: HeroProps) {
             <span className="font-mono text-[9px] tracking-widest text-[#A0A0A0] uppercase font-bold">Connect Links</span>
             <div className="w-12 h-[1px] bg-white/10" />
             <div className="flex items-center gap-3">
-              <a 
-                href="https://github.com/Mukesh-coder" 
-                target="_blank" 
-                rel="noreferrer" 
+              <a
+                href="https://github.com/Mukesh-coder"
+                target="_blank"
+                rel="noreferrer"
                 className="w-9 h-9 rounded-sm flex items-center justify-center border border-white/10 hover:border-[#00F5D4] hover:bg-white/5 text-neutral-400 hover:text-[#00F5D4] transition-all duration-300 pointer-events-auto"
                 aria-label="GitHub Developer Portal"
               >
                 <Github className="w-4 h-4" />
               </a>
-              <a 
-                href="https://linkedin.com/in/mukesh-gondane" 
-                target="_blank" 
-                rel="noreferrer" 
+              <a
+                href="https://linkedin.com/in/mukesh-gondane"
+                target="_blank"
+                rel="noreferrer"
                 className="w-9 h-9 rounded-sm flex items-center justify-center border border-white/10 hover:border-[#00F5D4] hover:bg-white/5 text-neutral-400 hover:text-[#00F5D4] transition-all duration-300 pointer-events-auto"
                 aria-label="LinkedIn Professional profile"
               >
                 <Linkedin className="w-4 h-4" />
               </a>
-              <a 
-                href="mailto:mukeshgondane40@gmail.com" 
+              <a
+                href="mailto:mukeshgondane40@gmail.com"
                 className="w-9 h-9 rounded-sm flex items-center justify-center border border-white/10 hover:border-[#00F5D4] hover:bg-white/5 text-neutral-400 hover:text-[#00F5D4] transition-all duration-300 pointer-events-auto"
                 aria-label="Developer Email Address"
               >
@@ -183,9 +183,9 @@ export default function Hero({ onOpenResume }: HeroProps) {
         {/* Right Hand: Visual mockups with Clean Minimalist rotate layouts */}
         <div className="lg:col-span-5 flex justify-center items-center pointer-events-none select-none">
           <div className="relative w-full max-w-[320px] aspect-[4/5]">
-            
-            <div 
-              ref={rightFrameRef} 
+
+            <div
+              ref={rightFrameRef}
               className="relative w-full h-full"
               style={{ transformStyle: 'preserve-3d' }}
             >
@@ -194,7 +194,7 @@ export default function Hero({ onOpenResume }: HeroProps) {
 
               {/* Core Image container rotated to mimic premium 3D design cards */}
               <div className="absolute inset-0 bg-[#111111] border border-white/10 rounded-2xl rotate-3 shadow-2xl overflow-hidden flex flex-col justify-between p-6">
-                
+
                 <div className="flex justify-between items-center text-[9px] font-mono text-[#A0A0A0]">
                   <span>MERN STACK ENGINE</span>
                   <span>v2.0 // ACTIVE</span>
@@ -203,9 +203,9 @@ export default function Hero({ onOpenResume }: HeroProps) {
                 <div className="flex-1 flex items-center justify-center py-4 relative">
                   <div className="w-[170px] h-[170px] rounded-full relative overflow-hidden flex items-center justify-center border border-white/10 bg-[#0e0e0e]">
                     {!imgErr ? (
-                      <img 
-                        src="/assets/mypass2.jpg" 
-                        alt="Mukesh Gondane Portrait" 
+                      <img
+                        src="/assets/mypass2.jpg"
+                        alt="Mukesh Gondane Portrait"
                         className="w-full h-full object-cover filter grayscale contrast-125 brightness-90 saturate-50 hover:grayscale-0 hover:scale-105 duration-500 transition-all"
                         referrerPolicy="no-referrer"
                         onError={() => setImgErr(true)}
@@ -234,13 +234,13 @@ export default function Hero({ onOpenResume }: HeroProps) {
               <div className="absolute -top-4 -right-12 p-3 bg-[#111111] border border-white/10 rounded-lg shadow-xl" style={{ transform: 'translateZ(30px)' }}>
                 <code className="text-xs text-[#00F5D4] font-mono">npm install magic</code>
               </div>
-              
+
               <div className="absolute bottom-12 -left-12 p-3 bg-[#111111] border border-white/10 rounded-lg shadow-xl" style={{ transform: 'translateZ(30px)' }}>
                 <span className="text-xs font-bold text-white uppercase tracking-wider font-display">2+ YEARS EXP</span>
               </div>
 
             </div>
-            
+
           </div>
         </div>
 
