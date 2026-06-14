@@ -204,7 +204,7 @@ export default function Hero({ onOpenResume }: HeroProps) {
                   <div className="w-[170px] h-[170px] rounded-full relative overflow-hidden flex items-center justify-center border border-white/10 bg-[#0e0e0e]">
                     {!imgErr ? (
                       <img
-                        src="/assets/mypass2.jpg"
+                        src="/public/assests/mypass2.jpg"
                         alt="Mukesh Gondane Portrait"
                         className="w-full h-full object-cover filter grayscale contrast-125 brightness-90 saturate-50 hover:grayscale-0 hover:scale-105 duration-500 transition-all"
                         referrerPolicy="no-referrer"
