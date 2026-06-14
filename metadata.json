@@ -1,0 +1,10 @@
+{
+  "name": "Mukesh Gondane | Portfolio",
+  "description": "Futuristic 3D Developer Portfolio for Mukesh Gondane, Full-Stack Software Developer, specializing in MERN stack, Laravel, and React Native.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
